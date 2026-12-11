@@ -201,3 +201,6 @@ Please enter the upload mode manually.
 
 * Molex connector and 3.3V Pin Header no more than 100mA load
 * 5V power source from USB-C, load capacity depends on USB-C adapter
+* Battery Holder Type PH2.0mm 2Pin 
+
+  <img src="./images/battery.jpg" alt="battery" width="320"/>
